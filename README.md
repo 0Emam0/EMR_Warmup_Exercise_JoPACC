@@ -6,6 +6,30 @@
 
 Analysis-ready datasets built from the payment system reports published by the **Jordan Payments and Clearing Company (JoPACC)**, covering **September 2024 to September 2026**. The work is a warm-up exercise for the DA&BI internship, prepared before the Executive Monthly Report (EMR) project and handed over to the data team.
 
+## What the data shows
+
+A few slides from the stakeholder deck, [`docs/Stakeholders_Meeting_Slides_Editable.pptx`](docs/Stakeholders_Meeting_Slides_Editable.pptx), built from these datasets.
+
+### Volume and value are growing, but the average payment is shrinking
+Transactions grew from 127M in 2023 to 364M in 2025 (+187%), while total value grew 35%, so the average transaction value fell by 53%.
+
+![Transactions, value and average transaction value, 2023 to 2025](assets/slides/transactions-value-average.png)
+
+### Bank accounts still carry most of the value
+In 2025 bank accounts held a stable ~62% of instant-payment volume and a growing 74.0% to 76.9% share of value.
+
+![The 2025 shift: bank accounts vs mobile wallets](assets/slides/2025-shift-bank-vs-wallet.png)
+
+### Wallets reach more women, and the gap is narrowing
+Women are 36% of CliQ users but 46.8% of JoMoPay users. The gap between the two systems' female share narrowed from 13.8 points in 2024 to 10.8 in 2025 (derived).
+
+![Gender gap on CliQ and JoMoPay](assets/slides/gender-gap-cliq-vs-jomopay.png)
+
+### Almost half of instant-payment users use a wallet only
+45.5% use a wallet only, 27.0% a bank account only and 27.1% both.
+
+![Share of users by account type](assets/slides/wallet-only-users.png)
+
 ## Datasets
 
 The final datasets are in [`dataset/`](dataset/). Each workbook has a `README` sheet that explains its layout and a raw data sheet that every other sheet reads from.
