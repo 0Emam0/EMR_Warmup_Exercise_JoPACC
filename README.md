@@ -8,7 +8,7 @@ Analysis-ready datasets built from the payment system reports published by the *
 
 ## What the data shows
 
-A few slides from the stakeholder deck, [`docs/Stakeholders_Meeting_Slides_Editable.pptx`](docs/Stakeholders_Meeting_Slides_Editable.pptx), built from these datasets.
+A few slides from the stakeholder deck, [`docs/report-redesign/Stakeholders_Meeting_Slides_Editable.pptx`](docs/report-redesign/Stakeholders_Meeting_Slides_Editable.pptx), built from these datasets.
 
 ### Volume and value are growing, but the average payment is shrinking
 Transactions grew from 127M in 2023 to 364M in 2025 (+187%), while total value grew 35%, so the average transaction value fell by 53%.
@@ -59,15 +59,22 @@ The final datasets are in [`dataset/`](dataset/). Each workbook has a `README` s
 ```
 assets/      Banner image used in this README
 dataset/     Final monthly, quarterly and yearly workbooks
-docs/        Project documentation, decks, data dictionary and gap analysis
+docs/        Documents, grouped by topic
+  project/                Project documentation, check-in and presentation script
+  data-documentation/     Data dictionary, report inventory and data model
+  report-analysis/        Gap analysis, insights and recommendations
+  report-redesign/        Proposed report layouts and stakeholder slides
+  gender-gap/             CliQ and JoMoPay gender gap
+  portal-and-prototypes/  Portal enhancement plan and interactive prototypes
+  brand/                  JoPACC fonts and colors
 etl/         First-pass Python extraction pipeline (kept for reference)
 workbooks/   First-pass output: one workbook per source PDF
 ```
 
 ### Documentation highlights
-- [`docs/jopacc_data_dictionary.pdf`](docs/jopacc_data_dictionary.pdf): field and metric definitions
-- [`docs/JoPACC_2024_2025_Report_Gap_Analysis.pdf`](docs/JoPACC_2024_2025_Report_Gap_Analysis.pdf): gaps in the reports' own analysis and commentary
-- [`docs/Map_to_EMR_Project_Documentation_v8.docx`](docs/Map_to_EMR_Project_Documentation_v8.docx): team documentation of the Map to EMR study
+- [`docs/data-documentation/jopacc_data_dictionary.pdf`](docs/data-documentation/jopacc_data_dictionary.pdf): field and metric definitions
+- [`docs/report-analysis/JoPACC_2024_2025_Report_Gap_Analysis.pdf`](docs/report-analysis/JoPACC_2024_2025_Report_Gap_Analysis.pdf): gaps in the reports' own analysis and commentary
+- [`docs/project/Map_to_EMR_Project_Documentation_v8.docx`](docs/project/Map_to_EMR_Project_Documentation_v8.docx): team documentation of the Map to EMR study
 
 ## First-pass ETL pipeline
 
