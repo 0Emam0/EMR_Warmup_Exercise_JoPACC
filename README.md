@@ -21,7 +21,7 @@ In 2025 bank accounts held a stable ~62% of instant-payment volume and a growing
 ![The 2025 shift: bank accounts vs mobile wallets](assets/slides/2025-shift-bank-vs-wallet.png)
 
 ### Wallets reach more women, and the gap is narrowing
-Women are 36% of CliQ users but 46.8% of JoMoPay users. The male-female gap on CliQ narrowed from 13.8 points in 2024 to 10.8 in 2025 (derived).
+Women are 36% of CliQ users but 46.8% of JoMoPay users. The gap between the two systems' female share narrowed from 13.8 points in 2024 to 10.8 in 2025 (derived).
 
 ![Gender gap on CliQ and JoMoPay](assets/slides/gender-gap-cliq-vs-jomopay.png)
 
